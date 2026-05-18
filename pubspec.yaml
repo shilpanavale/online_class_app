@@ -1,0 +1,38 @@
+name: online_class_app
+description: Flutter online class app with LiveKit live streaming.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # LiveKit Flutter SDK
+  livekit_client: ^2.2.0
+
+  # JWT signing for demo token generation
+  crypto: ^3.0.3
+
+  # State management
+  flutter_riverpod: ^2.5.1
+
+  # Navigation
+  go_router: ^14.0.0
+
+  # Icons
+  cupertino_icons: ^1.0.6
+  flutter_background: ^1.1.0
+  flutter_window_close: ^1.0.0
+  collection: '>=1.16.0'
+  flutter_webrtc: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
